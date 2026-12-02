@@ -1,7 +1,7 @@
 # CryptoStream
 ## Real-Time Cryptocurrency Monitoring Dashboard
 
-**Author:** Natoli Mayu  
+**Author:** Natoli ,Khadija,aditiya 
 **Course:** CSCI 312  
 **Instructor:** Dr. Adriano Cavalcanti  
 **Semester:** Fall 2026  
