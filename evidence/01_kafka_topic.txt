@@ -1,0 +1,2 @@
+Topic: crypto-prices	TopicId: VLxj89sRShuiFNPJY8hgQw	PartitionCount: 1	ReplicationFactor: 1	Configs: min.insync.replicas=1,segment.bytes=1073741824
+	Topic: crypto-prices	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 

@@ -1,0 +1,12 @@
+The consumer rebalance protocol (KIP-848) is production-ready! Set group.protocol=consumer to try it out. See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
+{"timestamp": "2026-12-01T23:23:47.541398+00:00", "symbol": "BTC", "price": 59516.795, "currency": "USD"}
+{"timestamp": "2026-12-01T23:23:47.876636+00:00", "symbol": "ETH", "price": 1659.175, "currency": "USD"}
+{"timestamp": "2026-12-01T23:23:58.012721+00:00", "symbol": "BTC", "price": 59508.925, "currency": "USD"}
+{"timestamp": "2026-12-01T23:23:58.215657+00:00", "symbol": "ETH", "price": 1659.135, "currency": "USD"}
+{"timestamp": "2026-12-01T23:24:08.331175+00:00", "symbol": "BTC", "price": 59532.155, "currency": "USD"}
+{"timestamp": "2026-12-01T23:24:08.478787+00:00", "symbol": "ETH", "price": 1659.79, "currency": "USD"}
+{"timestamp": "2026-12-01T23:24:18.658302+00:00", "symbol": "BTC", "price": 59552.895, "currency": "USD"}
+{"timestamp": "2026-12-01T23:24:18.791915+00:00", "symbol": "ETH", "price": 1660.765, "currency": "USD"}
+{"timestamp": "2026-12-01T23:24:28.901012+00:00", "symbol": "BTC", "price": 59546.255, "currency": "USD"}
+{"timestamp": "2026-12-01T23:24:29.087141+00:00", "symbol": "ETH", "price": 1660.765, "currency": "USD"}
+Processed a total of 10 messages

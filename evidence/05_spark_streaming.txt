@@ -1,0 +1,626 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+:: loading settings :: url = jar:file:/Users/natolimayu/Desktop/Kafka-Final-Task/.venv/lib/python3.12/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /Users/natolimayu/.ivy2.5.2/cache
+The jars for the packages stored in: /Users/natolimayu/.ivy2.5.2/jars
+org.apache.spark#spark-sql-kafka-0-10_2.13 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-c406ad9e-82ff-416e-b698-e3b9c782fa0e;1.0
+	confs: [default]
+	found org.apache.spark#spark-sql-kafka-0-10_2.13;4.0.1 in central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.0.1 in central
+	found org.apache.kafka#kafka-clients;3.9.1 in central
+	found org.lz4#lz4-java;1.8.0 in central
+	found org.xerial.snappy#snappy-java;1.1.10.7 in central
+	found org.slf4j#slf4j-api;2.0.16 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.4.1 in central
+	found org.apache.hadoop#hadoop-client-api;3.4.1 in central
+	found com.google.code.findbugs#jsr305;3.0.0 in central
+	found org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 in central
+	found org.apache.commons#commons-pool2;2.12.0 in central
+downloading https://repo1.maven.org/maven2/org/apache/spark/spark-sql-kafka-0-10_2.13/4.0.1/spark-sql-kafka-0-10_2.13-4.0.1.jar ...
+	[SUCCESSFUL ] org.apache.spark#spark-sql-kafka-0-10_2.13;4.0.1!spark-sql-kafka-0-10_2.13.jar (127ms)
+downloading https://repo1.maven.org/maven2/org/apache/spark/spark-token-provider-kafka-0-10_2.13/4.0.1/spark-token-provider-kafka-0-10_2.13-4.0.1.jar ...
+	[SUCCESSFUL ] org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.0.1!spark-token-provider-kafka-0-10_2.13.jar (142ms)
+downloading https://repo1.maven.org/maven2/org/scala-lang/modules/scala-parallel-collections_2.13/1.2.0/scala-parallel-collections_2.13-1.2.0.jar ...
+	[SUCCESSFUL ] org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0!scala-parallel-collections_2.13.jar (121ms)
+downloading https://repo1.maven.org/maven2/org/apache/kafka/kafka-clients/3.9.1/kafka-clients-3.9.1.jar ...
+	[SUCCESSFUL ] org.apache.kafka#kafka-clients;3.9.1!kafka-clients.jar (596ms)
+downloading https://repo1.maven.org/maven2/com/google/code/findbugs/jsr305/3.0.0/jsr305-3.0.0.jar ...
+	[SUCCESSFUL ] com.google.code.findbugs#jsr305;3.0.0!jsr305.jar (597ms)
+downloading https://repo1.maven.org/maven2/org/apache/commons/commons-pool2/2.12.0/commons-pool2-2.12.0.jar ...
+	[SUCCESSFUL ] org.apache.commons#commons-pool2;2.12.0!commons-pool2.jar (71ms)
+downloading https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-client-runtime/3.4.1/hadoop-client-runtime-3.4.1.jar ...
+	[SUCCESSFUL ] org.apache.hadoop#hadoop-client-runtime;3.4.1!hadoop-client-runtime.jar (1390ms)
+downloading https://repo1.maven.org/maven2/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar ...
+	[SUCCESSFUL ] org.lz4#lz4-java;1.8.0!lz4-java.jar (94ms)
+downloading https://repo1.maven.org/maven2/org/xerial/snappy/snappy-java/1.1.10.7/snappy-java-1.1.10.7.jar ...
+	[SUCCESSFUL ] org.xerial.snappy#snappy-java;1.1.10.7!snappy-java.jar(bundle) (241ms)
+downloading https://repo1.maven.org/maven2/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar ...
+	[SUCCESSFUL ] org.slf4j#slf4j-api;2.0.16!slf4j-api.jar (62ms)
+downloading https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-client-api/3.4.1/hadoop-client-api-3.4.1.jar ...
+	[SUCCESSFUL ] org.apache.hadoop#hadoop-client-api;3.4.1!hadoop-client-api.jar (840ms)
+:: resolution report :: resolve 6101ms :: artifacts dl 4297ms
+	:: modules in use:
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	org.apache.commons#commons-pool2;2.12.0 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.4.1 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.4.1 from central in [default]
+	org.apache.kafka#kafka-clients;3.9.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.13;4.0.1 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.0.1 from central in [default]
+	org.lz4#lz4-java;1.8.0 from central in [default]
+	org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.16 from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.7 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   11  |   11  |   11  |   0   ||   11  |   11  |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-c406ad9e-82ff-416e-b698-e3b9c782fa0e
+	confs: [default]
+	11 artifacts copied, 0 already retrieved (62683kB/345ms)
+26/12/01 17:45:57 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/01 17:46:04 INFO SparkContext: Running Spark version 4.0.1
+26/12/01 17:46:04 INFO SparkContext: OS info Mac OS X, 26.3, aarch64
+26/12/01 17:46:04 INFO SparkContext: Java version 21.0.6
+26/12/01 17:46:04 INFO ResourceUtils: ==============================================================
+26/12/01 17:46:04 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/01 17:46:04 INFO ResourceUtils: ==============================================================
+26/12/01 17:46:04 INFO SparkContext: Submitted application: CryptoPriceStreaming
+26/12/01 17:46:04 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/01 17:46:04 INFO ResourceProfile: Limiting resource is cpu
+26/12/01 17:46:04 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/01 17:46:04 INFO SecurityManager: Changing view acls to: natolimayu
+26/12/01 17:46:04 INFO SecurityManager: Changing modify acls to: natolimayu
+26/12/01 17:46:04 INFO SecurityManager: Changing view acls groups to: natolimayu
+26/12/01 17:46:04 INFO SecurityManager: Changing modify acls groups to: natolimayu
+26/12/01 17:46:04 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: natolimayu groups with view permissions: EMPTY; users with modify permissions: natolimayu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/01 17:46:05 INFO Utils: Successfully started service 'sparkDriver' on port 52497.
+26/12/01 17:46:05 INFO SparkEnv: Registering MapOutputTracker
+26/12/01 17:46:05 INFO SparkEnv: Registering BlockManagerMaster
+26/12/01 17:46:05 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/01 17:46:05 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/01 17:46:05 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/01 17:46:05 INFO DiskBlockManager: Created local directory at /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/blockmgr-01b6af27-0f4e-48be-9032-ba86c432a69b
+26/12/01 17:46:05 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/01 17:46:05 INFO JettyUtils: Start Jetty 127.0.0.1:4040 for SparkUI
+26/12/01 17:46:05 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/01 17:46:05 INFO SparkContext: Added JAR file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar at spark://localhost:52497/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO SparkContext: Added JAR file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar at spark://localhost:52497/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO SparkContext: Added JAR file:///Users/natolimayu/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar at spark://localhost:52497/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO SparkContext: Added JAR file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar at spark://localhost:52497/jars/org.apache.kafka_kafka-clients-3.9.1.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO SparkContext: Added JAR file:///Users/natolimayu/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at spark://localhost:52497/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO SparkContext: Added JAR file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar at spark://localhost:52497/jars/org.apache.commons_commons-pool2-2.12.0.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO SparkContext: Added JAR file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar at spark://localhost:52497/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO SparkContext: Added JAR file:///Users/natolimayu/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar at spark://localhost:52497/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO SparkContext: Added JAR file:///Users/natolimayu/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar at spark://localhost:52497/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO SparkContext: Added JAR file:///Users/natolimayu/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar at spark://localhost:52497/jars/org.slf4j_slf4j-api-2.0.16.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO SparkContext: Added JAR file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar at spark://localhost:52497/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO SparkContext: Added file file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar at file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: Copying /Users/natolimayu/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar
+26/12/01 17:46:05 INFO SparkContext: Added file file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar at file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: Copying /Users/natolimayu/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar
+26/12/01 17:46:05 INFO SparkContext: Added file file:///Users/natolimayu/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar at file:///Users/natolimayu/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: Copying /Users/natolimayu/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar
+26/12/01 17:46:05 INFO SparkContext: Added file file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar at file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: Copying /Users/natolimayu/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.kafka_kafka-clients-3.9.1.jar
+26/12/01 17:46:05 INFO SparkContext: Added file file:///Users/natolimayu/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at file:///Users/natolimayu/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: Copying /Users/natolimayu/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/com.google.code.findbugs_jsr305-3.0.0.jar
+26/12/01 17:46:05 INFO SparkContext: Added file file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar at file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: Copying /Users/natolimayu/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.commons_commons-pool2-2.12.0.jar
+26/12/01 17:46:05 INFO SparkContext: Added file file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar at file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: Copying /Users/natolimayu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar
+26/12/01 17:46:05 INFO SparkContext: Added file file:///Users/natolimayu/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar at file:///Users/natolimayu/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: Copying /Users/natolimayu/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.lz4_lz4-java-1.8.0.jar
+26/12/01 17:46:05 INFO SparkContext: Added file file:///Users/natolimayu/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar at file:///Users/natolimayu/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: Copying /Users/natolimayu/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.xerial.snappy_snappy-java-1.1.10.7.jar
+26/12/01 17:46:05 INFO SparkContext: Added file file:///Users/natolimayu/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar at file:///Users/natolimayu/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: Copying /Users/natolimayu/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.slf4j_slf4j-api-2.0.16.jar
+26/12/01 17:46:05 INFO SparkContext: Added file file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar at file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: Copying /Users/natolimayu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.hadoop_hadoop-client-api-3.4.1.jar
+26/12/01 17:46:05 INFO SecurityManager: Changing view acls to: natolimayu
+26/12/01 17:46:05 INFO SecurityManager: Changing modify acls to: natolimayu
+26/12/01 17:46:05 INFO SecurityManager: Changing view acls groups to: natolimayu
+26/12/01 17:46:05 INFO SecurityManager: Changing modify acls groups to: natolimayu
+26/12/01 17:46:05 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: natolimayu groups with view permissions: EMPTY; users with modify permissions: natolimayu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/01 17:46:05 INFO Executor: Starting executor ID driver on host localhost
+26/12/01 17:46:05 INFO Executor: OS info Mac OS X, 26.3, aarch64
+26/12/01 17:46:05 INFO Executor: Java version 21.0.6
+26/12/01 17:46:05 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/01 17:46:05 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@5af76c99 for default.
+26/12/01 17:46:05 INFO Executor: Fetching file:///Users/natolimayu/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: /Users/natolimayu/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/com.google.code.findbugs_jsr305-3.0.0.jar
+26/12/01 17:46:05 INFO Executor: Fetching file:///Users/natolimayu/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: /Users/natolimayu/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.xerial.snappy_snappy-java-1.1.10.7.jar
+26/12/01 17:46:05 INFO Executor: Fetching file:///Users/natolimayu/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: /Users/natolimayu/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.lz4_lz4-java-1.8.0.jar
+26/12/01 17:46:05 INFO Executor: Fetching file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar with timestamp 1796168764815
+26/12/01 17:46:05 INFO Utils: /Users/natolimayu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar
+26/12/01 17:46:06 INFO Executor: Fetching file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: /Users/natolimayu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.hadoop_hadoop-client-api-3.4.1.jar
+26/12/01 17:46:06 INFO Executor: Fetching file:///Users/natolimayu/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: /Users/natolimayu/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.slf4j_slf4j-api-2.0.16.jar
+26/12/01 17:46:06 INFO Executor: Fetching file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: /Users/natolimayu/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar
+26/12/01 17:46:06 INFO Executor: Fetching file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: /Users/natolimayu/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar
+26/12/01 17:46:06 INFO Executor: Fetching file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: /Users/natolimayu/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.commons_commons-pool2-2.12.0.jar
+26/12/01 17:46:06 INFO Executor: Fetching file:///Users/natolimayu/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: /Users/natolimayu/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar
+26/12/01 17:46:06 INFO Executor: Fetching file:///Users/natolimayu/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: /Users/natolimayu/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.kafka_kafka-clients-3.9.1.jar
+26/12/01 17:46:06 INFO Executor: Fetching spark://localhost:52497/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO TransportClientFactory: Successfully created connection to localhost/127.0.0.1:52497 after 16 ms (0 ms spent in bootstraps)
+26/12/01 17:46:06 INFO Utils: Fetching spark://localhost:52497/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp17806081541806137337.tmp
+26/12/01 17:46:06 INFO Utils: /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp17806081541806137337.tmp has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar
+26/12/01 17:46:06 INFO Executor: Adding file:/private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar to class loader default
+26/12/01 17:46:06 INFO Executor: Fetching spark://localhost:52497/jars/org.apache.kafka_kafka-clients-3.9.1.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: Fetching spark://localhost:52497/jars/org.apache.kafka_kafka-clients-3.9.1.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp7312477078175568883.tmp
+26/12/01 17:46:06 INFO Utils: /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp7312477078175568883.tmp has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.kafka_kafka-clients-3.9.1.jar
+26/12/01 17:46:06 INFO Executor: Adding file:/private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.kafka_kafka-clients-3.9.1.jar to class loader default
+26/12/01 17:46:06 INFO Executor: Fetching spark://localhost:52497/jars/org.slf4j_slf4j-api-2.0.16.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: Fetching spark://localhost:52497/jars/org.slf4j_slf4j-api-2.0.16.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp13622275338243576093.tmp
+26/12/01 17:46:06 INFO Utils: /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp13622275338243576093.tmp has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.slf4j_slf4j-api-2.0.16.jar
+26/12/01 17:46:06 INFO Executor: Adding file:/private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.slf4j_slf4j-api-2.0.16.jar to class loader default
+26/12/01 17:46:06 INFO Executor: Fetching spark://localhost:52497/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: Fetching spark://localhost:52497/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp10249471562132438051.tmp
+26/12/01 17:46:06 INFO Utils: /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp10249471562132438051.tmp has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/com.google.code.findbugs_jsr305-3.0.0.jar
+26/12/01 17:46:06 INFO Executor: Adding file:/private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/com.google.code.findbugs_jsr305-3.0.0.jar to class loader default
+26/12/01 17:46:06 INFO Executor: Fetching spark://localhost:52497/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: Fetching spark://localhost:52497/jars/org.lz4_lz4-java-1.8.0.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp17657415242946920278.tmp
+26/12/01 17:46:06 INFO Utils: /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp17657415242946920278.tmp has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.lz4_lz4-java-1.8.0.jar
+26/12/01 17:46:06 INFO Executor: Adding file:/private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.lz4_lz4-java-1.8.0.jar to class loader default
+26/12/01 17:46:06 INFO Executor: Fetching spark://localhost:52497/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: Fetching spark://localhost:52497/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp13360241653605603098.tmp
+26/12/01 17:46:06 INFO Utils: /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp13360241653605603098.tmp has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar
+26/12/01 17:46:06 INFO Executor: Adding file:/private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar to class loader default
+26/12/01 17:46:06 INFO Executor: Fetching spark://localhost:52497/jars/org.apache.commons_commons-pool2-2.12.0.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: Fetching spark://localhost:52497/jars/org.apache.commons_commons-pool2-2.12.0.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp63572103134736916.tmp
+26/12/01 17:46:06 INFO Utils: /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp63572103134736916.tmp has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.commons_commons-pool2-2.12.0.jar
+26/12/01 17:46:06 INFO Executor: Adding file:/private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.commons_commons-pool2-2.12.0.jar to class loader default
+26/12/01 17:46:06 INFO Executor: Fetching spark://localhost:52497/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: Fetching spark://localhost:52497/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp11169533229605520324.tmp
+26/12/01 17:46:06 INFO Utils: /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp11169533229605520324.tmp has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar
+26/12/01 17:46:06 INFO Executor: Adding file:/private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar to class loader default
+26/12/01 17:46:06 INFO Executor: Fetching spark://localhost:52497/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar with timestamp 1796168764815
+26/12/01 17:46:06 INFO Utils: Fetching spark://localhost:52497/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp11014776537937936440.tmp
+26/12/01 17:46:07 INFO Utils: /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp11014776537937936440.tmp has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.hadoop_hadoop-client-api-3.4.1.jar
+26/12/01 17:46:07 INFO Executor: Adding file:/private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.hadoop_hadoop-client-api-3.4.1.jar to class loader default
+26/12/01 17:46:07 INFO Executor: Fetching spark://localhost:52497/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar with timestamp 1796168764815
+26/12/01 17:46:07 INFO Utils: Fetching spark://localhost:52497/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp10058059473562420256.tmp
+26/12/01 17:46:07 INFO Utils: /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp10058059473562420256.tmp has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar
+26/12/01 17:46:07 INFO Executor: Adding file:/private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar to class loader default
+26/12/01 17:46:07 INFO Executor: Fetching spark://localhost:52497/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar with timestamp 1796168764815
+26/12/01 17:46:07 INFO Utils: Fetching spark://localhost:52497/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp5022677399671222416.tmp
+26/12/01 17:46:07 INFO Utils: /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/fetchFileTemp5022677399671222416.tmp has been previously copied to /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.xerial.snappy_snappy-java-1.1.10.7.jar
+26/12/01 17:46:07 INFO Executor: Adding file:/private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/spark-d779cb99-af76-4fa7-8607-34b898e322f9/userFiles-d0f8bd9a-898c-439d-b664-c893e792eb4e/org.xerial.snappy_snappy-java-1.1.10.7.jar to class loader default
+26/12/01 17:46:07 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 52500.
+26/12/01 17:46:07 INFO NettyBlockTransferService: Server created on localhost:52500
+26/12/01 17:46:07 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/01 17:46:07 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 52500, None)
+26/12/01 17:46:07 INFO BlockManagerMasterEndpoint: Registering block manager localhost:52500 with 434.4 MiB RAM, BlockManagerId(driver, localhost, 52500, None)
+26/12/01 17:46:07 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 52500, None)
+26/12/01 17:46:07 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 52500, None)
+26/12/01 17:46:10 WARN ResolveWriteToStream: Temporary checkpoint location created which is deleted normally when the query didn't fail: /private/var/folders/nn/nqqmmwss6h92tm36hkncpn1r0000gn/T/temporary-1054b6d8-5d96-49b6-8916-20c8218cd448. If it's required to delete it under any circumstances, please set spark.sql.streaming.forceDeleteTempCheckpointLocation to true. Important to know deleting temp checkpoint folder is best effort.
+26/12/01 17:46:10 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:23:47.541398+00:00|BTC   |59516.795|USD     |
+|2026-12-01T23:23:47.876636+00:00|ETH   |1659.175 |USD     |
+|2026-12-01T23:23:58.012721+00:00|BTC   |59508.925|USD     |
+|2026-12-01T23:23:58.215657+00:00|ETH   |1659.135 |USD     |
+|2026-12-01T23:24:08.331175+00:00|BTC   |59532.155|USD     |
+|2026-12-01T23:24:08.478787+00:00|ETH   |1659.79  |USD     |
+|2026-12-01T23:24:18.658302+00:00|BTC   |59552.895|USD     |
+|2026-12-01T23:24:18.791915+00:00|ETH   |1660.765 |USD     |
+|2026-12-01T23:24:28.901012+00:00|BTC   |59546.255|USD     |
+|2026-12-01T23:24:29.087141+00:00|ETH   |1660.765 |USD     |
+|2026-12-01T23:24:39.214713+00:00|BTC   |59540.515|USD     |
+|2026-12-01T23:24:39.334925+00:00|ETH   |1660.39  |USD     |
+|2026-12-01T23:24:49.418638+00:00|BTC   |59540.515|USD     |
+|2026-12-01T23:24:49.584209+00:00|ETH   |1660.65  |USD     |
+|2026-12-01T23:24:59.669159+00:00|BTC   |59521.9  |USD     |
+|2026-12-01T23:24:59.802138+00:00|ETH   |1659.625 |USD     |
+|2026-12-01T23:25:10.298229+00:00|BTC   |59519.665|USD     |
+|2026-12-01T23:25:10.511373+00:00|ETH   |1659.645 |USD     |
+|2026-12-01T23:25:20.745204+00:00|BTC   |59526.635|USD     |
+|2026-12-01T23:25:20.867517+00:00|ETH   |1660.005 |USD     |
++--------------------------------+------+---------+--------+
+only showing top 20 rows
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:46:17.944575+00:00|BTC   |59525.505|USD     |
+|2026-12-01T23:46:18.080640+00:00|ETH   |1659.815 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++--------------------------------+------+--------+--------+
+|timestamp                       |symbol|price   |currency|
++--------------------------------+------+--------+--------+
+|2026-12-01T23:46:28.221138+00:00|BTC   |59528.88|USD     |
+|2026-12-01T23:46:28.432698+00:00|ETH   |1659.815|USD     |
++--------------------------------+------+--------+--------+
+
+-------------------------------------------
+Batch: 3
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:46:38.523167+00:00|BTC   |59508.745|USD     |
+|2026-12-01T23:46:38.606354+00:00|ETH   |1659.55  |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 4
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:46:48.772696+00:00|BTC   |59495.035|USD     |
+|2026-12-01T23:46:48.857722+00:00|ETH   |1658.995 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 5
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:46:58.990103+00:00|BTC   |59529.135|USD     |
+|2026-12-01T23:46:59.130785+00:00|ETH   |1660.005 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 6
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:47:09.289652+00:00|BTC   |59528.715|USD     |
+|2026-12-01T23:47:09.379135+00:00|ETH   |1659.955 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 7
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:47:19.577890+00:00|BTC   |59528.915|USD     |
+|2026-12-01T23:47:19.750023+00:00|ETH   |1659.745 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 8
+-------------------------------------------
++--------------------------------+------+--------+--------+
+|timestamp                       |symbol|price   |currency|
++--------------------------------+------+--------+--------+
+|2026-12-01T23:47:29.849241+00:00|BTC   |59532.6 |USD     |
+|2026-12-01T23:47:29.927409+00:00|ETH   |1660.075|USD     |
++--------------------------------+------+--------+--------+
+
+-------------------------------------------
+Batch: 9
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:47:40.015925+00:00|BTC   |59535.055|USD     |
+|2026-12-01T23:47:40.175168+00:00|ETH   |1659.935 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 10
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:47:50.246092+00:00|BTC   |59531.275|USD     |
+|2026-12-01T23:47:50.342269+00:00|ETH   |1659.515 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 11
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:48:00.633678+00:00|BTC   |59529.815|USD     |
+|2026-12-01T23:48:00.780060+00:00|ETH   |1659.645 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 12
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:48:10.922424+00:00|BTC   |59529.815|USD     |
+|2026-12-01T23:48:11.092451+00:00|ETH   |1659.645 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 13
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:48:21.310513+00:00|BTC   |59533.625|USD     |
+|2026-12-01T23:48:21.845435+00:00|ETH   |1659.855 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 14
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:48:34.330916+00:00|BTC   |59534.045|USD     |
+|2026-12-01T23:48:34.451841+00:00|ETH   |1659.76  |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 15
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:48:44.648195+00:00|BTC   |59531.165|USD     |
+|2026-12-01T23:48:44.770933+00:00|ETH   |1659.76  |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 16
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:48:54.864160+00:00|BTC   |59531.165|USD     |
+|2026-12-01T23:48:55.449331+00:00|ETH   |1659.69  |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 17
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:49:05.683965+00:00|BTC   |59532.665|USD     |
+|2026-12-01T23:49:05.845828+00:00|ETH   |1660.005 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 18
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:49:15.941347+00:00|BTC   |59538.235|USD     |
+|2026-12-01T23:49:16.162158+00:00|ETH   |1659.99  |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 19
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:49:26.268195+00:00|BTC   |59538.235|USD     |
+|2026-12-01T23:49:26.358007+00:00|ETH   |1659.99  |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 20
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:49:36.549698+00:00|BTC   |59543.375|USD     |
+|2026-12-01T23:49:36.681952+00:00|ETH   |1659.885 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 21
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:49:46.776040+00:00|BTC   |59543.375|USD     |
+|2026-12-01T23:49:46.902793+00:00|ETH   |1659.885 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 22
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:49:57.057773+00:00|BTC   |59561.325|USD     |
+|2026-12-01T23:49:57.197863+00:00|ETH   |1660.425 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 23
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:50:07.281671+00:00|BTC   |59554.675|USD     |
+|2026-12-01T23:50:07.484595+00:00|ETH   |1660.18  |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 24
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:50:17.634262+00:00|BTC   |59563.775|USD     |
+|2026-12-01T23:50:17.751112+00:00|ETH   |1660.18  |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 25
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:50:28.026145+00:00|BTC   |59547.445|USD     |
+|2026-12-01T23:50:28.160085+00:00|ETH   |1660.59  |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 26
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:54:44.341089+00:00|BTC   |59610.205|USD     |
+|2026-12-01T23:54:44.440618+00:00|ETH   |1662.075 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 27
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:54:54.561396+00:00|BTC   |59610.205|USD     |
+|2026-12-01T23:54:54.698630+00:00|ETH   |1662.075 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 28
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:55:04.894919+00:00|BTC   |59636.425|USD     |
+|2026-12-01T23:55:05.307988+00:00|ETH   |1662.735 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 29
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:55:15.442367+00:00|BTC   |59648.585|USD     |
+|2026-12-01T23:55:15.577144+00:00|ETH   |1663.83  |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 30
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:55:25.820369+00:00|BTC   |59646.385|USD     |
+|2026-12-01T23:55:25.909355+00:00|ETH   |1663.34  |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 31
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:57:42.637558+00:00|BTC   |59603.315|USD     |
+|2026-12-01T23:57:42.758208+00:00|ETH   |1661.3   |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 32
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:57:52.852860+00:00|BTC   |59604.175|USD     |
+|2026-12-01T23:57:52.976944+00:00|ETH   |1661.3   |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 33
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:58:06.368479+00:00|BTC   |59604.175|USD     |
+|2026-12-01T23:58:06.502124+00:00|ETH   |1661.4   |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 34
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:58:16.688578+00:00|BTC   |59593.355|USD     |
+|2026-12-01T23:58:16.815688+00:00|ETH   |1660.965 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 35
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:58:26.898262+00:00|BTC   |59593.355|USD     |
+|2026-12-01T23:58:26.990117+00:00|ETH   |1660.965 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 36
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:58:37.174476+00:00|BTC   |59591.135|USD     |
+|2026-12-01T23:58:37.268476+00:00|ETH   |1660.965 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 37
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:58:47.347860+00:00|BTC   |59591.135|USD     |
+|2026-12-01T23:58:47.423792+00:00|ETH   |1660.895 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 38
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:58:57.583096+00:00|BTC   |59591.035|USD     |
+|2026-12-01T23:58:57.701452+00:00|ETH   |1660.885 |USD     |
++--------------------------------+------+---------+--------+
+
+-------------------------------------------
+Batch: 39
+-------------------------------------------
++--------------------------------+------+---------+--------+
+|timestamp                       |symbol|price    |currency|
++--------------------------------+------+---------+--------+
+|2026-12-01T23:59:07.815495+00:00|BTC   |59591.035|USD     |
+|2026-12-01T23:59:07.933646+00:00|ETH   |1660.885 |USD     |
++--------------------------------+------+---------+--------+
+
